@@ -1,0 +1,144 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+body{
+    background-color:#1B1010 ;
+}
+.body{
+    color: white;
+    padding: 50px;
+    height: 100v;
+    display: flex;
+    align-items: end;
+    position: fixed;
+      background-color:#1B1010 
+}
+.lanre{
+    padding-left: 200px;
+    text-align: center;
+}
+ .lanre li {
+    margin-left: 150px;
+    align-content: end;
+    display: flex;
+ }
+
+
+    
+ 
+
+ ul{
+    display: flex;
+ }
+ ul li{
+    list-style: none;
+ }
+ ul li a{
+    text-decoration: none;
+     color: white;
+ }
+ .get{
+    color: white;
+    padding: 200px;
+    justify-content: 20px;
+    font-size: 38px;
+ }
+  .Written a{
+    color: yellow;
+ }
+
+
+ .section{
+    color: white;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.section :hover {
+    background-color: yellow;
+    color: black;
+}
+
+.all  a{
+     background-color: gold;
+}
+.section li{
+    list-style: none;
+}
+.section li a{
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 10px;
+    border-radius: 20px;
+}
+.end{
+    padding: 25px;
+    background-color: blanchedalmond;
+}
+
+.newpaper{
+    background-color: #3a1919;
+    margin: auto;
+    padding: 40px;
+    border-radius: 10px;
+    
+}
+.newpaper h4{
+    margin-bottom: 20px;
+
+}
+.subcribe{
+    display: flex;
+    gap: 20px;
+
+}
+.subcribe input{
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-bottom: 2px solid #888;
+    background: transparent;
+    color: white;
+
+}
+
+.subcribe button{
+    background: #ff3b3b;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    color: white;
+    cursor: pointer;
+
+}
+.up{
+    text-decoration: none;
+    color: white;
+}
+.up:hover{
+    color: #ffc726;
+}
+.down{
+    text-decoration:none ;
+    color: #ffe793;
+}
+
+.down:hover{
+    color: #ffc726;
+}
+.last{
+    text-decoration: none;
+    color:  white;
+
+}
+
+.last:hover{
+    color:  #ffc726;;
+}
